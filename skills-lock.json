@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "skills": {
+    "application-performance-performance-optimization": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/application-performance-performance-optimization/SKILL.md",
+      "computedHash": "57e39c189a5a94a7124ee549f2a8eeac101e7d76def5dab8c5f00b83042735f4"
+    },
+    "architect-review": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/architect-review/SKILL.md",
+      "computedHash": "8f4c53993a32f9e757e60172fc2f13a9baa93d7a4ae5e9c1c3a2fa2a63d047f5"
+    },
+    "backend-architect": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/backend-architect/SKILL.md",
+      "computedHash": "bf1bf91a14af6a45a97393a358e7e3cd6b78b818bb881a441669a49d86801648"
+    },
+    "backend-security-coder": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/backend-security-coder/SKILL.md",
+      "computedHash": "1a3f0f299003a7ddda5ca19ac081baee21a2794469f8bf045a241b9786088b90"
+    },
+    "qdrant-clients-sdk": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-clients-sdk/SKILL.md",
+      "computedHash": "4839c9a85a600c7885961f71550c70567b9d7083d7362ee727a5343a4137572f"
+    },
+    "qdrant-model-migration": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-model-migration/SKILL.md",
+      "computedHash": "f2091465a67cfc603f0250b0d71331f31dbed7efeec03a08b733933de17beecd"
+    },
+    "qdrant-monitoring": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-monitoring/SKILL.md",
+      "computedHash": "58298992a60d81e74a3748a9036593be7143c11fc74805f80dd224c67a216e9f"
+    },
+    "qdrant-performance-optimization": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-performance-optimization/SKILL.md",
+      "computedHash": "93ddb7288887f81f688c9fb63c2d7cacbab75375c783a27639924b918453c034"
+    },
+    "qdrant-scaling": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-scaling/SKILL.md",
+      "computedHash": "586c199ebe5329d8f7b15e97ffa9c63782c55913cd17aa35c894280b4c371be5"
+    },
+    "qdrant-search-quality": {
+      "source": "qdrant/skills",
+      "sourceType": "github",
+      "skillPath": "skills/qdrant-search-quality/SKILL.md",
+      "computedHash": "90ac3000301272a54eb5812316ad03a0a0d893ff3aae4d948d67fb060df85a21"
+    },
+    "react-component-performance": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-component-performance/SKILL.md",
+      "computedHash": "a681eefba7180cde0bc6337101608bf5aec9a0e474f590e8d76bb1643ac64db4"
+    },
+    "react-state-management": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-state-management/SKILL.md",
+      "computedHash": "6cf3c1071d870c7f57f65c02ac21bdf80748913a833fc759bf3fe3f6a128847e"
+    },
+    "react-ui-patterns": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-ui-patterns/SKILL.md",
+      "computedHash": "aba633c645a5bc91119e1d3ef86c542a985581b280fda905a6c198f5e4dfa22e"
+    },
+    "vector-database-engineer": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vector-database-engineer/SKILL.md",
+      "computedHash": "a39bf626ed2f3edbb2878c91e4be777724317bce10b7840947489d418f937214"
+    },
+    "vector-index-tuning": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vector-index-tuning/SKILL.md",
+      "computedHash": "defb59856d26d097fe91af0e74b17fe78722c09d970dbbe55b647540a06171ca"
+    }
+  }
+}
